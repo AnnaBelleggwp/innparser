@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtualenv
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Output
+*.xlsx
+
+# Playwright caches (optional)
+playwright-report/
+test-results/
+.cache/
